@@ -1,12 +1,12 @@
-# 👋 ¡Hola! Soy Ander
+# BIENVENIDO A MI PERFIL!!
 
 <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggCGT11Qkq6u10/giphy.gif" alt="Coding GIF" width="250" />
+  <img src="https://media1.tenor.com/m/t0GVuLG_3kkAAAAC/nitori-kawashiro.gif" alt="Nitori Touhou GIF" width="250" />
 </div>
 
 ## 👨‍💻 Sobre mí
 
-Estudiante de Ingeniería de Sistemas Computacionales, actualmente cursando el 7° ciclo. Soy un desarrollador de software con experiencia práctica en **frontend, backend y mobile**. Estoy preparado para integrarme a equipos y participar activamente en el desarrollo de proyectos tecnológicos. Me apasiona construir soluciones funcionales y escalables, aportando dedicación y esfuerzo en cada etapa del proceso.
+Soy un **Desarrollador de Software** (Egresado en Ingeniería de Software con IA) con experiencia práctica en desarrollo **frontend, backend y mobile**. Estoy preparado para asumir nuevos retos, integrarme a equipos dinámicos y participar activamente en el desarrollo de proyectos tecnológicos. Me apasiona construir soluciones funcionales, optimizadas y escalables, aportando dedicación y esfuerzo en cada línea de código.
 
 ---
 
